@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "version": "3.0",
+    "updated": "2026-02-22",
+    "description": "Morning briefing configuration — curated watchlist + editorial brief"
+  },
+  "schedule": {
+    "time": "05:00",
+    "timezone": "Asia/Jerusalem",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+  },
+  "sections": {
+    "polymarket": {
+      "enabled": true,
+      "mode": "watchlist",
+      "_comment": "Only these slugs are fetched. Partial match — slug just needs to contain the string. Update monthly or when events shift.",
+      "categories": {
+        "geopolitics": {
+          "label": "Geopolitics",
+          "slugs": [
+            "us-strikes-iran",
+            "us-x-iran-meeting",
+            "us-iran-nuclear-deal",
+            "khamenei-out",
+            "russia-x-ukraine-ceasefire",
+            "xi-jinping-out",
+            "us-acquire-any-part-of-greenland",
+            "china-invade-taiwan",
+            "israel"
+          ]
+        },
+        "macro": {
+          "label": "Fed & Macro",
+          "slugs": [
+            "fed-decision",
+            "us-recession",
+            "government-shutdown",
+            "tariffs-generate",
+            "gold-gc-hit",
+            "will-inflation"
+          ]
+        },
+        "crypto": {
+          "label": "Crypto",
+          "slugs": [
+            "price-will-bitcoin",
+            "price-will-ethereum",
+            "bitcoin-etf",
+            "bitcoin-strategic-reserve",
+            "crypto-executive-order",
+            "sec-approve"
+          ]
+        },
+        "trump_policy": {
+          "label": "Trump Policy",
+          "slugs": [
+            "trump-deport-250000-500000",
+            "trump-deport-750000-or-more"
+          ]
+        }
+      }
+    },
+    "crypto": {
+      "enabled": true,
+      "assets": ["BTC", "ETH"],
+      "include": {
+        "price": true,
+        "24h_change": true,
+        "7d_change": true,
+        "fear_greed": true,
+        "funding_rates": true,
+        "liquidations": true,
+        "etf_flows": true
+      }
+    },
+    "macro": {
+      "enabled": true,
+      "include": {
+        "gold": true,
+        "silver": true,
+        "dxy": true,
+        "us10y": true,
+        "spx": true,
+        "vix": true,
+        "usd_ils": true
+      },
+      "stocks": {
+        "enabled": true,
+        "tickers": ["TSLA"]
+      }
+    },
+    "motivation": {
+      "enabled": true,
+      "style": "hormozi_goggins",
+      "description": "Daily motivation in the style of Alex Hormozi and David Goggins - aggressive, no excuses, relentless"
+    },
+    "business_ideas": {
+      "enabled": false
+    },
+    "geopolitics": {
+      "enabled": true,
+      "regions": ["middle_east", "us_china", "russia_ukraine", "europe"],
+      "sources": ["reuters", "bloomberg", "times_of_israel"]
+    },
+    "israel": {
+      "enabled": true,
+      "include": {
+        "shekel": true,
+        "tase": true,
+        "security_news": true,
+        "tech_news": true
+      }
+    },
+    "calendar": {
+      "enabled": true,
+      "include": {
+        "fomc": true,
+        "cpi": true,
+        "jobs_report": true,
+        "earnings": true,
+        "crypto_events": true
+      }
+    }
+  },
+  "calendar": {
+    "fomc": [
+      "2026-03-18", "2026-04-29", "2026-06-17", "2026-07-29",
+      "2026-09-16", "2026-10-28", "2026-12-09"
+    ],
+    "cpi": [
+      "2026-03-11", "2026-04-10", "2026-05-12", "2026-06-10",
+      "2026-07-14", "2026-08-12", "2026-09-11", "2026-10-14",
+      "2026-11-10", "2026-12-10"
+    ],
+    "nfp": [
+      "2026-03-06", "2026-04-03", "2026-05-08", "2026-06-05",
+      "2026-07-02", "2026-08-07", "2026-09-04", "2026-10-02",
+      "2026-11-06", "2026-12-04"
+    ],
+    "crypto": [
+      { "date": "2026-03-01", "label": "~20 millionth BTC mined (approx)", "type": "btc" },
+      { "date": "2026-06-15", "label": "ETH Glamsterdam hard fork (approx)", "type": "eth" },
+      { "date": "2026-12-01", "label": "ETH Heze-Bogota hard fork (approx)", "type": "eth" }
+    ],
+    "earnings": [
+      { "date": "2026-04-22", "label": "TSLA Q1 earnings (approx)", "type": "earnings" },
+      { "date": "2026-05-01", "label": "MSTR Q1 earnings (approx)", "type": "earnings" },
+      { "date": "2026-05-07", "label": "COIN Q1 earnings (approx)", "type": "earnings" }
+    ],
+    "unlocks": [
+      { "date": "2026-03-15", "label": "WBT major unlock (~$4.2B)", "type": "unlock" }
+    ]
+  },
+  "github": {
+    "releaseWatchlist": [
+      "bitcoin/bitcoin",
+      "lightning/bolts",
+      "lightningnetwork/lnd",
+      "ElementsProject/lightning",
+      "langchain-ai/langchain",
+      "significant-gravitas/AutoGPT",
+      "anthropics/anthropic-cookbook",
+      "openai/openai-python",
+      "huggingface/transformers",
+      "ggerganov/llama.cpp",
+      "ollama/ollama",
+      "plandex-ai/plandex",
+      "All-Hands-AI/OpenHands",
+      "microsoft/autogen",
+      "crewAIInc/crewAI"
+    ]
+  },
+  "apiKeys": {
+    "alphaVantage": "LICKC9LR52R9FMUH",
+    "cryptoPanic": "d4bbd9cf229367a00c67dc8f954fa62550fbf385"
+  },
+  "format": {
+    "style": "concise",
+    "emoji": true,
+    "tables": true,
+    "max_length": 4000
+  }
+}

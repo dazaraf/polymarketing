@@ -1,0 +1,6 @@
+node_modules/
+data/signals.json
+data/signals-previous.json
+data/signals-history.json
+data/signals-report.html
+.DS_Store
